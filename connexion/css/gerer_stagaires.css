@@ -1,0 +1,179 @@
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    min-height: 150vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0%;
+}
+
+/* TABLEAU */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #122c69;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.success {
+    color: green;
+    background-color: #d4edda;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #c3e6cb;
+}
+
+
+/* FORMULAIRE DE SUPPRESSION */
+form {
+    display: inline;
+}
+
+
+/* BOUTON GLISSANT  ajouter un admin*/
+.glowing-button {
+  background: transparent;
+  font-weight: bold;
+  box-shadow: 0 0 3px #00eeff, 0 0 10px #00eeff;
+  
+}
+
+.glowing-button:hover {
+  background: #00eeff;
+  color: #000;
+  box-shadow: 0 0 1px #00eeff, 0 0 2px #00eeff, 0 0 4px #00eeff;
+}
+/* Bouton submit */
+button[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+
+
+section {
+    margin-top: 100px;
+    padding: 80px 40px;
+    background: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 12px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 36px;
+    color: #3d8ce0;
+    margin-bottom: 20px;/*binha w bin eli tahtha*/
+    margin-top: 5px; 
+}
+section h3 {
+    font-size: 20px;
+    color: #000;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+section p {
+    font-size: 18px;
+    color: #555;
+    max-width: 600px;
+    margin: 0 auto;
+}
+/* ---- FORMULAIRES ---- */
+form {
+    display: flex;
+    flex-direction:row;
+    gap: 10px;
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Champs input */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border 0.3s;
+}
+
+input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+
+
+/* ---- LIENS <a> DANS LE TABLEAU ---- */
+.actions a {
+    display: inline-block;
+    margin-right: 10px;
+    padding: 6px 12px;
+    background-color: rgb(175, 192, 221);
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.actions a:hover {
+    background-color: #1e7e34;
+    color: black;
+}
+
+.actions a:last-child {
+    background-color: rgb(175, 192, 221);
+}
+
+.actions a:last-child:hover {
+    background-color: #c82333;
+}
+
+/* ---- MESSAGES ---- */
+
+.error {
+    color: red;
+    text-align: center;
+    font-weight: bold;
+}
